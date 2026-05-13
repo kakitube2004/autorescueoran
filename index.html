@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Auto Rescue Oran</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+<header class="bg-black text-white p-6 text-center">
+  <h1 class="text-3xl font-bold">Auto Rescue & Body Repair</h1>
+  <p dir="rtl" class="text-sm mt-2">خدمة سحب السيارات و تصليح الهيكل - وهران</p>
+</header>
+
+<section class="p-10 text-center bg-gradient-to-r from-black to-gray-800 text-white">
+  <h2 class="text-3xl font-bold">Fast & Reliable Service 🚗</h2>
+  <p class="mt-4 text-gray-300">
+    We provide professional towing and body repair services in Oran.
+  </p>
+
+  <div class="mt-6 flex justify-center gap-4">
+    <a href="tel:0775063612" class="bg-white text-black px-6 py-3 rounded-xl">📞 Call Now</a>
+    <a href="https://wa.me/213775063612" target="_blank" class="bg-green-600 text-white px-6 py-3 rounded-xl">💬 WhatsApp</a>
+  </div>
+</section>
+
+<section class="p-10">
+  <h2 class="text-xl font-semibold text-center mb-6">Our Services | خدماتنا</h2>
+  <div class="grid md:grid-cols-3 gap-6">
+    <div class="p-6 bg-white rounded-2xl shadow">
+      <h3 class="font-bold">Car Towing</h3>
+      <p class="text-sm mt-2">24/7 towing service</p>
+    </div>
+    <div class="p-6 bg-white rounded-2xl shadow">
+      <h3 class="font-bold">Body Repair</h3>
+      <p class="text-sm mt-2">Accident repair & paint</p>
+    </div>
+    <div class="p-6 bg-white rounded-2xl shadow">
+      <h3 class="font-bold">Road Assistance</h3>
+      <p class="text-sm mt-2">Emergency help anytime</p>
+    </div>
+  </div>
+</section>
+
+<section class="p-10 bg-white">
+  <h2 class="text-xl font-semibold text-center mb-6">Our Work | أعمالنا</h2>
+    <div class="max-w-6xl mx-auto overflow-x-auto">
+      <div class="flex items-center gap-4 min-w-max">
+      <img src="assets/images/rescue-truck.jpg" alt="Auto rescue truck in service" class="rounded-xl shadow-lg w-56 h-36 object-cover flex-shrink-0">
+      <img src="assets/images/work-1.jpg" alt="Auto repair project photo 1" class="rounded-xl shadow-lg w-56 h-36 object-cover flex-shrink-0">
+      <img src="assets/images/work-2.jpg" alt="Auto repair project photo 2" class="rounded-xl shadow-lg w-56 h-36 object-cover flex-shrink-0">
+      <img src="assets/images/work-3.jpg" alt="Auto repair project photo 3" class="rounded-xl shadow-lg w-56 h-36 object-cover flex-shrink-0">
+      <img src="assets/images/work-4.jpg" alt="Auto repair project photo 4" class="rounded-xl shadow-lg w-56 h-36 object-cover flex-shrink-0">
+      </div>
+    </div>
+</section>
+
+<section class="p-10">
+  <h2 class="text-xl font-semibold text-center mb-6">Contact</h2>
+  <form onsubmit="sendMsg(event)" class="max-w-xl mx-auto bg-white p-6 rounded-2xl shadow">
+    <input name="name" placeholder="Name" class="w-full p-3 mb-4 border rounded-lg" required>
+    <input name="phone" placeholder="Phone" class="w-full p-3 mb-4 border rounded-lg" required>
+    <textarea name="message" placeholder="Message" class="w-full p-3 mb-4 border rounded-lg" required></textarea>
+    <button class="w-full bg-black text-white p-3 rounded-lg">Send</button>
+  </form>
+</section>
+
+<a href="tel:0775063612" class="fixed bottom-5 right-5 bg-green-600 text-white px-6 py-4 rounded-full shadow-lg">📞</a>
+
+<footer class="bg-black text-white text-center p-4">
+  <p>📍 Oran, Algeria</p>
+  <p>📞 0775063612</p>
+</footer>
+
+<script>
+function sendMsg(e){
+ e.preventDefault();
+ const name=e.target.name.value;
+ const phone=e.target.phone.value;
+ const msg=e.target.message.value;
+ window.open(`https://wa.me/213775063612?text=Name:${name}%0APhone:${phone}%0AMessage:${msg}`);
+}
+</script>
+
+</body>
+</html>
